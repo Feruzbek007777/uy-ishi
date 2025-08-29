@@ -1,0 +1,9 @@
+{% extends "templates/base.html" %}
+{% block content %}
+  <h1>Autosalon loyihasi</h1>
+  <p>Sahifani tanlang:</p>
+  <ul>
+    <li><a href="{% url 'brands' %}">Brands sahifasi</a></li>
+    <li><a href="{% url 'cars' %}">Cars sahifasi</a></li>
+  </ul>
+{% endblock %}

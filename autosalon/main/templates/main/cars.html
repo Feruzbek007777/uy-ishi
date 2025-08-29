@@ -1,0 +1,14 @@
+{% extends "main/base.html" %}
+
+{% block content %}
+<div class="container mt-4">
+    <h2>Cars</h2>
+    <ul>
+        {% for car in cars %}
+            <li>{{ car.name }} — {{ car.brand.name }}</li>
+        {% empty %}
+            <li>Hali mashinalar qo‘shilmagan</li>
+        {% endfor %}
+    </ul>
+</div>
+{% endblock %}
